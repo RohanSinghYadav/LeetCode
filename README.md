@@ -10,6 +10,7 @@ DSA Solving / Tracking Repo
 | [0004-median-of-two-sorted-arrays](https://github.com/RohanSinghYadav7/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/RohanSinghYadav7/LeetCode/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/RohanSinghYadav7/LeetCode/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/RohanSinghYadav7/LeetCode/tree/master/0015-3sum) |
 | [0877-stone-game](https://github.com/RohanSinghYadav7/LeetCode/tree/master/0877-stone-game) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/RohanSinghYadav7/LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/RohanSinghYadav7/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -95,6 +96,7 @@ DSA Solving / Tracking Repo
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/RohanSinghYadav7/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/RohanSinghYadav7/LeetCode/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/RohanSinghYadav7/LeetCode/tree/master/0015-3sum) |
 | [2396-strictly-palindromic-number](https://github.com/RohanSinghYadav7/LeetCode/tree/master/2396-strictly-palindromic-number) |
 ## Dynamic Programming
 |  |
@@ -124,6 +126,7 @@ DSA Solving / Tracking Repo
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/RohanSinghYadav7/LeetCode/tree/master/0015-3sum) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/RohanSinghYadav7/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/RohanSinghYadav7/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3886-sum-of-sortable-integers](https://github.com/RohanSinghYadav7/LeetCode/tree/master/3886-sum-of-sortable-integers) |
