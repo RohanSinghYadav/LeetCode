@@ -1,13 +1,19 @@
 class Solution:
-    def isValid(self, s:str) -> bool:
+    def isValid(self, s: str) -> bool:
         stack = []
-        pairs = { ")":"(", "}":"{", "]":"["}
+        pairs = {'(': ')', '{': '}', '[': ']'}
 
         for char in s:
-            if char in pairs.values():
+            if char in pairs:
                 stack.append(char)
 
-            elif not stack or stack.pop() != pairs[char]:
-                return False
+            else:
+                if not stack:
+                    return False
+
+                top = stack.pop()
+
+                if pairs[top] != char:
+                    return False
 
         return len(stack) == 0
