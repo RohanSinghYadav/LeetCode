@@ -6,14 +6,11 @@ class Solution:
         for char in s:
             if char in pairs:
                 stack.append(char)
-
             else:
                 if not stack:
                     return False
 
-                top = stack.pop()
-
-                if pairs[top] != char:
+                if pairs[stack.pop()] != char:
                     return False
 
-        return len(stack) == 0
+        return not stack
