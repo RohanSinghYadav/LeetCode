@@ -1,10 +1,9 @@
 class Solution:
     def isValid(self, s: str) -> bool:
         stack = []
-        pairs = {'(': ')', '{': '}', '[': ']'}
 
         for char in s:
-            if char in pairs:
+            if char in "({[":
                 stack.append(char)
 
             else:
@@ -13,7 +12,9 @@ class Solution:
 
                 top = stack.pop()
 
-                if pairs[top] != char:
+                if (char == ')' and top != '(') or \
+                   (char == '}' and top != '{') or \
+                   (char == ']' and top != '['):
                     return False
 
         return len(stack) == 0
